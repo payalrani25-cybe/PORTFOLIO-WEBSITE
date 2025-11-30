@@ -1,0 +1,80 @@
+
+   *{ margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: white;
+    color: black;
+}
+
+header {
+    background-color: limegreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+ a {
+    color: white;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+
+.grid-container {
+    display: grid;
+    grid-area: recipe-card recipe-card recipe-card
+               recipe-card recipe-card recipe-card
+               recipe-card recipe-card recipe-card
+               recipe-card recipe-card recipe-card
+               recipe-card recipe-card recipe-card;
+    gap: 20px;
+    padding: 20px; 
+}
+
+.recipe-card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 8px rgba(0,0,0,0.1); 
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.recipe-card:hover {
+    transform: scale(1.05);
+}
+
+.recipe-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.recipe-card h2 {
+    margin: 10px 0;
+    color: green;
+}
+
+.recipe-card p {
+    padding: 0 10px 15px;
+}
+
+footer {
+    background-color:limegreen;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+#foot, #head{
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+}
+
+.link{
+justify-content: space-between;
+}
